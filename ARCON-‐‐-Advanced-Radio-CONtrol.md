@@ -1,5 +1,5 @@
 ## Abstract
-ARCON is a utility which performs many of the functions of various radio remote control systems (RigCAT, FLRIG, Hamlib, etc.) by providing a service which may be directed to make radio control changes via a TCP socket.  The command list is short and simple, plain text.  Query commands also exist to get some information about the attached radio as well.
+ARCON is a utility which performs many of the functions of various radio remote control systems (RigCAT, FLRIG, Hamlib, etc.) by providing a service which may be directed to make radio control changes via a TCP socket.  The socket command list is short and simple, and is plain text.  This is in line with how the Hamlib rigctld program works.  Query commands also exist to get some information about the attached radio state as well.  By externalizing the radio device's model into an approachable end user text file, the program is quite small and light and does not require building ARCON for dozens and dozens of radios which the user will never have a need.
 
 By using RSON files for each radio, the running ARCON instance is able to load a modified RSON file at will (while running) and reconfigure itself.  Old connectivity is torn down and new connectivity is built up.  Additionally, a completely different RSON file may be specified on the TCP command socket to load the data for a completely different radio.  Again, the connectivity is torn down and the new RSON file is read and the connectivity is built up.  Connections may be made via serial port or TCP socket to the radio.
 
@@ -15,6 +15,8 @@ The primary control functions in plan are:
 8) Mode change -- the suggested base set of modes are USB,LSB,AM,CW,DATA1,DATA2,DATA3.  The user may add custom mode names at will in the RSON file to enable custom or esoteric modes.  For instance, a user may wish to add modes LDATA1,LDATA2,LDATA3 to have LSB based DIGITAL mode switching.
 
 Not all radios accommodate all of the above control functions.  Any functions which are not implemented are simply left blank when building the RSON file for the radio.
+
+The TCP Server connectivity is not covered by TLS, so it is recommended to keep the remote radios in play to the local LAN or to use a managed tunnel such as ZeroTier.  The first iteration of ARCON will expect the radio and ARCON program to run on the same PC, so that the serially connected radios may readily be connected together.
 
 ## Planned expansion of command structures
 The DStar radios which have a Fast Data function will be adding multiple commands to the future ARCON functionality.  That particular data set will be encapsulated in a "dstar":{} JSON object.
