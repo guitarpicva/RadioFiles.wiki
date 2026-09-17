@@ -10,4 +10,4 @@ With an opened RSON file, the utility will display a dialog with the value names
 
 RSON Releases will be made for Linux, RPi (AARCH64) and Windows.
 
-[Home](https://github.com/guitarpicva/RadioFiles/wiki) [text](url)
+[Home](https://github.com/guitarpicva/RadioFiles/wiki) [ARCON -- Advanced Radio CONtrol](https://github.com/guitarpicva/RadioFiles/wiki/ARCON-%E2%80%90%E2%80%90-Advanced-Radio-CONtrol)
