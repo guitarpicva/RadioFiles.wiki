@@ -6,4 +6,4 @@ All radio items and commands are encapsulated in JSON (the RSON files) and a UI 
 
 ARCON (Advanced Radio Control) will use these RSON files to configure itself for remote control of various aspects of the attached radio.
 
-RSON UI and ARCON service have yet to be put into repositories, but that is forthcoming, and the initial repo will be functional with at least a few radios across CAT/CI-V and Yaesu BCD as well as one more esoteric choice of CODAN Envoy/Sentry.
+RSON UI is in pre-release, and ARCON has yet to be committed to a repo, but that is forthcoming, and the initial repo will be functional with at least a few radios across CAT/CI-V and Yaesu BCD as well as one esoteric choice of CODAN Envoy/Sentry.
