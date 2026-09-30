@@ -8,6 +8,6 @@ Once a new RSON configuration has been made, the Save button will write the prop
 
 With an opened RSON file, the utility will display a dialog with the value names and values printed (key/value pairs).
 
-RSON Releases will be made for Linux, RPi (aarch64) and Windows x64.  MacOS release versions may be possible in the future but are very low priority.
+RSON Releases will be made for Linux (x64), RPi (aarch64) and Windows (x64).  MacOS release versions may be possible in the future but are very low priority.
 
 [Home](https://github.com/guitarpicva/RadioFiles/wiki)
